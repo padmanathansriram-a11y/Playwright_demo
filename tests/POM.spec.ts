@@ -7,7 +7,7 @@ import {paymentPage} from '../Pages/payment'
 test("Tool_shop_demo",async({page})=>{
     const log_page= new LoginPage(page)
     await log_page.openApp()
-    await log_page.login("customer333@practicesoftwaretesting.com","Welcome@565#")
+    await log_page.login("customer@practicesoftwaretesting.com","welcome01")
     await log_page.home_navigation()
     const homePage=new HomePage(page)
     await homePage.urWorthy()
@@ -23,7 +23,7 @@ test("Tool_shop_demo",async({page})=>{
     const payPage=new paymentPage(page)
     await payPage.chkOut()
     await page.waitForTimeout(2000)
-    await payPage.login2('newcustomer@softwaretesting.com','Welcome@ab3#')
+    await payPage.login2("customer@practicesoftwaretesting.com","welcome01")
     await page.waitForTimeout(2000)
     await payPage.chkOut()
     await payPage.details()

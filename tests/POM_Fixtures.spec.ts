@@ -4,7 +4,7 @@ import {test} from '../fixtures/POM_fixtures'
 test("Tool_shop_demo_using POM and Fixtures",async({page,loginPage,homePage,addToCart,Payment})=>{
     
     await loginPage.openApp()
-    await loginPage.login("qawolf@123.com","Qawolf@123#")
+    await loginPage.login("customer@practicesoftwaretesting.com","welcome01")
     await loginPage.home_navigation()
     
     await homePage.urWorthy()
@@ -20,7 +20,7 @@ test("Tool_shop_demo_using POM and Fixtures",async({page,loginPage,homePage,addT
     
     await Payment.chkOut()
     await page.waitForTimeout(2000)
-    await Payment.login2('qawolf@123.com','Qawolf@123#')
+    await Payment.login2("customer@practicesoftwaretesting.com","welcome01")
     await page.waitForTimeout(2000)
     await Payment.chkOut()
     await Payment.details()
